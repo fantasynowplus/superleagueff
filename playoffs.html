@@ -1,0 +1,58 @@
+---
+title: "Super League Playoffs — Charity Fantasy Football"
+description: "Live Super League playoff standings. 80 teams enter, the highest scorers each week advance, and one team takes the ring."
+---
+{% include head.html %}
+<link rel="stylesheet" href="css/playoffs.css">
+{% include header.html %}
+
+<section class="hero" style="padding-bottom: 40px;">
+  <div class="wrap">
+    <div class="eyebrow">Playoff Standings</div>
+    <h1>Score big or go <em>home</em>.</h1>
+    <p class="lede">The top 80 teams from the regular season are in. Every week the highest scorers advance and the rest are eliminated, until one champion is left.</p>
+  </div>
+</section>
+
+<section class="po-section">
+  <div class="po-container">
+    <div class="po-tabs" id="po-tabs" role="tablist"></div>
+
+    <div class="po-round-head">
+      <div>
+        <h2 id="po-round-title">Playoffs</h2>
+        <p id="po-round-sub"></p>
+      </div>
+      <span class="po-status" id="po-round-status"></span>
+    </div>
+
+    <div class="po-notice" id="po-notice" hidden></div>
+
+    <div class="po-summary" id="po-summary"></div>
+
+    <div class="po-controls">
+      <input type="search" id="po-search" placeholder="Search team">
+      <select id="po-division">
+        <option value="">All Divisions</option>
+      </select>
+    </div>
+
+    <div id="po-error" class="po-error" hidden></div>
+
+    <div class="po-table-wrapper">
+      <table class="po-table">
+        <thead id="po-thead"></thead>
+        <tbody id="po-tbody">
+          <tr><td class="po-empty" colspan="7">Loading playoff standings...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="po-footnote">Ties at the cut line are broken by regular-season Points For. Scores refresh every 15 minutes during games. Seeds are locked from the final regular-season <a href="standings.html">standings</a>.</p>
+  </div>
+</section>
+
+{% include footer.html %}
+  <script src="js/playoffs.js"></script>
+</body>
+</html>
