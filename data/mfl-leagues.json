@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:18:33.502Z",
+  "generated_at": "2027-01-01T23:30:34.414Z",
   "leagues": {
     "57322": {
       "division": "Doctor Strange",
@@ -12,7 +12,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:13.404Z",
+      "last_success": "2027-01-01T23:30:18.881Z",
       "last_error": null
     },
     "1380664401819869184": {
@@ -26,7 +26,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:04.832Z",
+      "last_success": "2027-01-01T23:29:27.870Z",
       "last_error": null
     },
     "1223726947859701760": {
@@ -40,7 +40,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:08.066Z",
+      "last_success": "2027-01-01T23:29:30.141Z",
       "last_error": null
     },
     "1223726858080620544": {
@@ -54,7 +54,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:11.098Z",
+      "last_success": "2027-01-01T23:29:32.345Z",
       "last_error": null
     },
     "1223727062196420608": {
@@ -68,7 +68,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:14.019Z",
+      "last_success": "2027-01-01T23:29:34.500Z",
       "last_error": null
     },
     "1223726996723339264": {
@@ -82,7 +82,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:16.959Z",
+      "last_success": "2027-01-01T23:29:36.573Z",
       "last_error": null
     },
     "1238141561359835136": {
@@ -96,7 +96,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:19.957Z",
+      "last_success": "2027-01-01T23:29:38.731Z",
       "last_error": null
     },
     "1223726783707230209": {
@@ -110,7 +110,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:22.850Z",
+      "last_success": "2027-01-01T23:29:40.887Z",
       "last_error": null
     },
     "1243328883655196672": {
@@ -124,7 +124,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:25.765Z",
+      "last_success": "2027-01-01T23:29:42.948Z",
       "last_error": null
     },
     "1243378828642881536": {
@@ -138,7 +138,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:28.681Z",
+      "last_success": "2027-01-01T23:29:45.060Z",
       "last_error": null
     },
     "1243624288804671488": {
@@ -152,7 +152,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:31.591Z",
+      "last_success": "2027-01-01T23:29:47.179Z",
       "last_error": null
     },
     "1248672053377126400": {
@@ -166,7 +166,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:34.528Z",
+      "last_success": "2027-01-01T23:29:49.265Z",
       "last_error": null
     },
     "1108850789075738624": {
@@ -180,7 +180,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:37.459Z",
+      "last_success": "2027-01-01T23:29:51.365Z",
       "last_error": null
     },
     "1108852548250865664": {
@@ -194,7 +194,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:40.325Z",
+      "last_success": "2027-01-01T23:29:53.412Z",
       "last_error": null
     },
     "1109605107756347392": {
@@ -208,7 +208,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:43.213Z",
+      "last_success": "2027-01-01T23:29:55.528Z",
       "last_error": null
     },
     "1111330385205616640": {
@@ -222,7 +222,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:46.179Z",
+      "last_success": "2027-01-01T23:29:57.651Z",
       "last_error": null
     },
     "1111724018601672704": {
@@ -236,7 +236,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:48.947Z",
+      "last_success": "2027-01-01T23:29:59.725Z",
       "last_error": null
     },
     "1114660659519737856": {
@@ -250,7 +250,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:52.004Z",
+      "last_success": "2027-01-01T23:30:01.905Z",
       "last_error": null
     },
     "1116439889706352640": {
@@ -264,7 +264,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:54.795Z",
+      "last_success": "2027-01-01T23:30:04.109Z",
       "last_error": null
     },
     "1380664203186028544": {
@@ -278,7 +278,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:57.648Z",
+      "last_success": "2027-01-01T23:30:06.189Z",
       "last_error": null
     },
     "1392512521302196224": {
@@ -292,7 +292,7 @@
       "draft_round": 18,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:17:59.498Z",
+      "last_success": "2027-01-01T23:30:07.871Z",
       "last_error": null
     },
     "1398496745947693056": {
@@ -306,7 +306,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:01.339Z",
+      "last_success": "2027-01-01T23:30:09.495Z",
       "last_error": null
     },
     "1380664437198831616": {
@@ -320,7 +320,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:04.648Z",
+      "last_success": "2027-01-01T23:30:11.840Z",
       "last_error": null
     },
     "1380663420742799360": {
@@ -334,7 +334,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:07.567Z",
+      "last_success": "2027-01-01T23:30:14.075Z",
       "last_error": null
     },
     "1380664367653068800": {
@@ -348,7 +348,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:10.394Z",
+      "last_success": "2027-01-01T23:30:16.472Z",
       "last_error": null
     },
     "1385124104255868928": {
@@ -362,7 +362,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:16.334Z",
+      "last_success": "2027-01-01T23:30:21.596Z",
       "last_error": null
     },
     "1380664167270207488": {
@@ -376,7 +376,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:19.144Z",
+      "last_success": "2027-01-01T23:30:23.783Z",
       "last_error": null
     },
     "1215048014754758656": {
@@ -390,7 +390,7 @@
       "draft_round": 20,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:22.013Z",
+      "last_success": "2027-01-01T23:30:25.904Z",
       "last_error": null
     },
     "1380664238221053952": {
@@ -404,7 +404,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:24.870Z",
+      "last_success": "2027-01-01T23:30:28.004Z",
       "last_error": null
     },
     "1380664085921685504": {
@@ -418,7 +418,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:27.877Z",
+      "last_success": "2027-01-01T23:30:30.185Z",
       "last_error": null
     },
     "1380664130427437056": {
@@ -432,7 +432,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:30.708Z",
+      "last_success": "2027-01-01T23:30:32.284Z",
       "last_error": null
     },
     "1380664329744945152": {
@@ -446,7 +446,7 @@
       "draft_round": 14,
       "draft_complete": true,
       "stage": 4,
-      "last_success": "2027-01-01T17:18:33.502Z",
+      "last_success": "2027-01-01T23:30:34.414Z",
       "last_error": null
     }
   }
